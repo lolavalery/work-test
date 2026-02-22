@@ -1,0 +1,1 @@
+my secondary school name is skido
