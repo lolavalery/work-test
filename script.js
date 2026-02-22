@@ -1,1 +1,1 @@
-my secondary school name is skido
+My secondary school name is skido
